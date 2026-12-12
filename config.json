@@ -1,0 +1,9 @@
+
+{
+    "project_name": "Hospital Appointment Booking - Web Sourcing",
+    "target_url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_India",
+    "request_timeout": 20,
+    "output_file": "hospital_appointments.csv",
+    "log_file": "scraping_errors.log",
+    "benchmark_runs": 5
+}
